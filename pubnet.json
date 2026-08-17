@@ -8,6 +8,11 @@
     "address": "GDEWOLMOPAVRTGNJVWOE6U6LHZVAWIJZVWM6PDLCFTUTJJEKSU32TO5W",
     "domain": "centre.io",
     "notes": "Remapped from circle.com which does not host stellar.toml"
+  },  
+  {
+    "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
+    "domain": "blend.capital",
+    "notes": "BLND issuer account was locked without home_domain"
   },
   {
     "address": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
