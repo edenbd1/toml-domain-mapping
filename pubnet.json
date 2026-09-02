@@ -65,5 +65,10 @@
   {
     "address": "CAUP7NFABXE5TJRL3FKTPMWRLC7IAXYDCTHQRFSCLR5TMGKHOOQO772J",
     "domain": "solv.finance"
-  }  
+  },
+  {
+    "address": "GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q",
+    "domain": "usdt0.to",
+    "notes": "Provided by the USDT0 team"
+  }
 ]
